@@ -1,9 +1,9 @@
 # 👋 Welcome to My GitHub Profile!
 
-Hi, I'm **Mohamed BOUADDI** ! I'm a Data Engineering student (EST) .
+Hi, I'm **Mohamed BOUADDI** ! I'm a Data Engineering student (ENSAM) .
 
 ## 🚀 About Me
-🎓  Student at **Higher School of Technology (EST)** — Major: **Data Engineering**  
+🎓  Student at **Higher School of Technology (EST)** and **École nationale supérieure d'arts et métiers** — Major: **Data Engineering**  
 📍   Interests: **Data Engineering**, **ETL & Data Warehousing**, **Big Data**, **Machine Learning**, **Data Visualization**  
 🚀  Goal: build reliable data pipelines, turn raw data into value, and deliver clear insights.
 
@@ -27,7 +27,6 @@ Hi, I'm **Mohamed BOUADDI** ! I'm a Data Engineering student (EST) .
 
 
 ## 📚 Currently
-- 📌 Working on my **Final Year Project (FYP / PFE)** in Data/BI/ML/Big Data
 - 🧩 Improving: clean code, data architecture, documentation, and testing
 
 
